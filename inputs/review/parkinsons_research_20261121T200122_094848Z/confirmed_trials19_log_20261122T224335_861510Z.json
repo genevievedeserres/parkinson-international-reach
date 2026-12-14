@@ -1,0 +1,42 @@
+{
+  "batch": "CONFIRMED_TRIAL_STUDY_SPECIFIC_REVIEW19_V1",
+  "snapshot": "parkinsons_research_20261121T200122_094848Z",
+  "recorded_at_utc": "2026-11-22T22:43:35.861510+00:00",
+  "changed_ids": [
+    "NCT06141317",
+    "NCT04730245"
+  ],
+  "preserved_non_pending_ids": [],
+  "decisions_before_sha256": "a006799061554834e559ea2a573ba140fee8e0d62e60cc2ef8b9fa320fb95b26",
+  "decisions_after_sha256": "b3dc1cace315c68cac062aad95810035ba3e66b5ae20d95be41c9a61f04d9b0c",
+  "input_sha256": {
+    "raw_snapshot": "d59eaa28ca39abe11c1d84d24bc61a202cba1071f346b83f73f853a7e2a9e9ae",
+    "review_pack": "792424b9ad0b9288993d2d93df9126f22feb1d9b4a3606d5d8a5a12892a99aa8",
+    "sponsor_decisions": "15b5d463a7aee2e317a06b9652384a27be555acdbef74d72e2d54d842dcec388"
+  },
+  "backup_file": "/workspace/scratch/56c23912bf37/working/validation_project/data/review/parkinsons_research_20261121T200122_094848Z/backups/clinical_decisions_before_rule19_20261122T224335_861510Z.csv",
+  "adjudications": {
+    "NCT06141317": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_BIOLOGICAL_TREATMENT_COMMERCIAL_LEAD_CONFIRMED",
+      "scope_tag": "PD_PATIENT_CELL_TREATMENT_DEVELOPMENT",
+      "intervention_family": "CELL_THERAPY_BIOLOGICAL",
+      "expected_product_name": "PASC transplantation (25 million PASCs/patient)",
+      "expected_product_type": "BIOLOGICAL",
+      "sensitivity_flags": "CELL_THERAPY|FIRST_POSTED_AFTER_REPORTED_STUDY_START",
+      "rationale": "The registered phase 1/2 randomized interventional study administers adipose-derived cell treatment to Parkinson disease participants, with saline control and therapeutic/safety assessments. The product is registered as BIOLOGICAL and the ClusterXStem-Costa Rica lead has a documented commercial YES decision. First Posted is 2023-11-21, placing the registration in the 2020-2024 period. This is after the reported actual start (2023-06-23), and before reported actual completion (2025-09-01). Inclusion concerns registry-study eligibility, not proof of product properties, clinical benefit or approval. Do not merge the Costa Rica company with its affiliates.",
+      "protocol_sha256": "b0f759ed2869e287ce67cc99cb5828c409705a6a5fa774b307c1b034429cfabd"
+    },
+    "NCT04730245": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DRUG_REGIMEN_COMMERCIAL_LEAD_CONFIRMED",
+      "scope_tag": "PD_MOTOR_COMPLICATION_DRUG_REGIMEN",
+      "intervention_family": "DRUG_REGIMEN",
+      "expected_product_name": "sodium phosphate enema, oral rifaximin and polyethylene glycol",
+      "expected_product_type": "DRUG",
+      "sensitivity_flags": "COMMERCIAL_HEALTHCARE_LEAD|PD_SYMPTOM_COMPLICATION_TREATMENT|SINGLE_GROUP_DRUG_REGIMEN|FIRST_POSTED_AFTER_ACTUAL_COMPLETION|FIRST_POSTED_AFTER_REPORTED_STUDY_START",
+      "rationale": "The registered phase 1 interventional study administers a sodium-phosphate enema, oral rifaximin and polyethylene-glycol regimen to Parkinson disease participants with motor complications. The intervention is registered as DRUG and the Torre Medica Sante lead has a documented commercial YES decision. It is drug-regimen development involving microbiota modification, not a fecal-microbiota transplant study. First Posted is 2021-01-29, so it belongs to the 2020-2024 registration period, while actual completion is recorded as 2020-03-30. Retain the single-group and late-registration flags; the registration is not proof of research newly conducted in 2021.",
+      "protocol_sha256": "3a8f8138660347bf5fb7858c913153b8a0a5c6128e583ba5607ae253ceefbff1"
+    }
+  }
+}

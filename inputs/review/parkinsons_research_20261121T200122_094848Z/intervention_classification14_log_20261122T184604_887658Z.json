@@ -1,0 +1,125 @@
+{
+  "batch": "INTERVENTION_CLASSIFICATION_STUDY_SPECIFIC_REVIEW_V1",
+  "snapshot": "parkinsons_research_20261121T200122_094848Z",
+  "recorded_at_utc": "2026-11-22T18:46:04.887658+00:00",
+  "changed_ids": [
+    "NCT05603312",
+    "NCT04778176",
+    "NCT06037590",
+    "NCT06753331",
+    "NCT05894343",
+    "NCT06647277",
+    "NCT03462043",
+    "NCT03541356",
+    "NCT02408562",
+    "NCT03683225"
+  ],
+  "preserved_non_pending_ids": [],
+  "decisions_before_sha256": "7896e49705dfc9d9189897aa75229ff62df57a74721e2016ea2507d1f0fdc2c7",
+  "decisions_after_sha256": "e83b1e83f67097fb6b6c44f74d62fdcc2eeb1e1d157c1fa34d588953854e776e",
+  "input_sha256": {
+    "raw_snapshot": "d59eaa28ca39abe11c1d84d24bc61a202cba1071f346b83f73f853a7e2a9e9ae",
+    "review_pack": "792424b9ad0b9288993d2d93df9126f22feb1d9b4a3606d5d8a5a12892a99aa8",
+    "sponsor_decisions": "188af6300414f6a6ec0d5637d022cf910b8f48a83319977675f20fcb93705d3d"
+  },
+  "backup_file": "/workspace/scratch/56c23912bf37/working/validation_project/data/review/parkinsons_research_20261121T200122_094848Z/backups/clinical_decisions_before_rule14_20261122T184604_887658Z.csv",
+  "adjudications": {
+    "NCT05603312": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_TREATMENT_INTERVENTION_NARRATIVE_REVIEW",
+      "family": "GENE_THERAPY_BIOLOGICAL",
+      "scope_tag": "PD_GENE_THERAPY_ADMINISTRATION",
+      "rationale": "AAV-mediated GAD gene transfer is administered by bilateral infusion in Parkinson disease participants. The GENETIC registry code is retained; the described therapeutic gene product qualifies within the biological-treatment scope.",
+      "sensitivity_flags": "GENE_THERAPY",
+      "protocol_sha256": "d82b94ab391fdd7cd0eb895105324f0979e67626ef531ad10e0fbca9501c2bf4"
+    },
+    "NCT04778176": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_TREATMENT_INTERVENTION_NARRATIVE_REVIEW",
+      "family": "DRUG_DELIVERY_COMBINATION",
+      "scope_tag": "PD_DRUG_DELIVERY_DEVELOPMENT",
+      "rationale": "The DopaFuse system continuously administers levodopa/carbidopa to Parkinson disease patients; plasma exposure, safety and motor symptoms are evaluated. This is administration of a medicine through a delivery system, rather than a device-only intervention.",
+      "sensitivity_flags": "DRUG_DELIVERY_STUDY",
+      "protocol_sha256": "76d9e59773307a88a34a5960736ad27508f16ad158134be106468197e742b934"
+    },
+    "NCT06037590": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_TREATMENT_INTERVENTION_NARRATIVE_REVIEW",
+      "family": "DRUG_DELIVERY_COMBINATION",
+      "scope_tag": "HEALTHY_VOLUNTEER_DRUG_BIOAVAILABILITY",
+      "rationale": "Levodopa Cyclops and INBRIJA administer inhaled levodopa for a comparative bioavailability study in healthy volunteers. The narrative explicitly links formulation development to treatment of Parkinson OFF episodes. Included under the previously documented healthy-volunteer development scope.",
+      "sensitivity_flags": "HEALTHY_VOLUNTEER_STUDY|DRUG_DELIVERY_STUDY|COMPARATIVE_BIOAVAILABILITY",
+      "protocol_sha256": "324f1d4ab4eab4c8230062ead7dfab76c20e49f28d5396348d318a4ad889c32a"
+    },
+    "NCT06753331": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_TREATMENT_INTERVENTION_NARRATIVE_REVIEW",
+      "family": "CELL_THERAPY_BIOLOGICAL",
+      "scope_tag": "PD_CELL_THERAPY_ADMINISTRATION",
+      "rationale": "DSP-1083 implantation administers dopaminergic progenitor cells derived from induced pluripotent stem cells in Parkinson disease patients, compared with sham surgery. This is a therapeutic cell product despite the COMBINATION_PRODUCT registry code.",
+      "sensitivity_flags": "CELL_THERAPY",
+      "protocol_sha256": "c6838e1fa4a6079d4b127bfe4477ac1c43fd5793c7a2a0dfa590c674e5ac2032"
+    },
+    "NCT05894343": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_TREATMENT_INTERVENTION_NARRATIVE_REVIEW",
+      "family": "GENE_THERAPY_BIOLOGICAL",
+      "scope_tag": "PD_ACTIVE_TREATMENT_EXTENSION",
+      "rationale": "This registration includes both long-term follow-up and an active-treatment arm: participants previously randomized to sham surgery in MGT-GAD-025 can receive open-label bilateral AAV-GAD treatment. It is not follow-up-only. Count as a distinct eligible NCT registration under the current rule; retain its link to the parent registration and assess sensitivity excluding linked extensions.",
+      "sensitivity_flags": "GENE_THERAPY|LINKED_ACTIVE_TREATMENT_EXTENSION",
+      "linked_nct_id": "NCT05603312",
+      "supporting_source_url": "https://cdn.clinicaltrials.gov/large-docs/12/NCT05603312/Prot_SAP_000.pdf",
+      "supporting_source_accessed_on": "2026-11-22",
+      "supporting_source_note": "Parent protocol MGT-GAD-025 v6.0 dated 2023-09-22 describes the option of bilateral open-label AAV-GAD for sham participants in MGT-GAD-026. The snapshot arm descriptions directly establish the active treatment.",
+      "protocol_sha256": "48762cecc812e81854ce6ae2863c30d8d7dc01553a2bdc7a89c00605187a88a0"
+    },
+    "NCT06647277": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_TREATMENT_INTERVENTION_NARRATIVE_REVIEW",
+      "family": "MICROBIOTA_BIOLOGICAL_TREATMENT",
+      "scope_tag": "PD_MICROBIOTA_TREATMENT_ADMINISTRATION",
+      "rationale": "The narrative describes fecal microbiota transplantation following ten days of vancomycin in Parkinson disease patients, with safety and Parkinson symptom/quality-of-life assessments. Included as biological treatment development despite COMBINATION_PRODUCT and SUPPORTIVE_CARE labels. FDA biological-product classification supports the product-family interpretation; it does not establish efficacy or approval for Parkinson disease.",
+      "sensitivity_flags": "MICROBIOTA_TREATMENT|SUPPORTIVE_CARE_LABEL",
+      "supporting_source_url": "https://www.fda.gov/vaccines-blood-biologics/fecal-microbiota-products",
+      "supporting_source_accessed_on": "2026-11-22",
+      "supporting_source_note": "FDA identifies fecal microbiota products used for disease diagnosis, prevention or treatment as biological products. Used solely to support intervention-family classification, not a finding about this trial product or indication approval.",
+      "protocol_sha256": "f295fb00ce27abd51ca2a9dbc2f365971b5fca344c8862f0e3167d9c6f9ea906"
+    },
+    "NCT03462043": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_TREATMENT_INTERVENTION_NARRATIVE_REVIEW",
+      "family": "DRUG_DELIVERY_COMBINATION",
+      "scope_tag": "PD_DRUG_DELIVERY_BIOAVAILABILITY",
+      "rationale": "ND0612 subcutaneous infusion and carbidopa-levodopa enteral suspension administer qualifying medicines to advanced Parkinson disease patients for a relative-bioavailability comparison. Drug delivery combination coding does not make this a device-only study.",
+      "sensitivity_flags": "DRUG_DELIVERY_STUDY|COMPARATIVE_BIOAVAILABILITY",
+      "protocol_sha256": "d4f6f981bbe5f0bb1ee2eccec1cbbd8da431c56a65c2805cd4c40a5b1e46b4ad"
+    },
+    "NCT03541356": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_TREATMENT_INTERVENTION_NARRATIVE_REVIEW",
+      "family": "DRUG_DELIVERY_COMBINATION",
+      "scope_tag": "PD_INTRANASAL_DRUG_DEVELOPMENT",
+      "rationale": "INP103 uses the POD device to administer intranasal levodopa, including a levodopa/carbidopa arm, in levodopa-responsive Parkinson disease patients. Safety, pharmacokinetics and pharmacodynamic response are studied; this is medicine development through a delivery device.",
+      "sensitivity_flags": "DRUG_DELIVERY_STUDY",
+      "protocol_sha256": "02ff5011d6ef021f65a1afd8b27e3dc92067fe012023918dab5dbda3a99b0bd3"
+    },
+    "NCT02408562": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_TREATMENT_INTERVENTION_NARRATIVE_REVIEW",
+      "family": "THERAPEUTIC_PROTEIN_BIOLOGICAL",
+      "scope_tag": "PD_PROTEIN_INFUSION_DEVELOPMENT",
+      "rationale": "The experimental arm administers sNN0031 infusion solution through an implanted infusion system in Parkinson disease patients, versus artificial-CSF placebo. The intervention alias is rhPDGF-BB and an outcome measures Platelet Derived Growth Factor-BB in CSF. Included as therapeutic protein development, while retaining the original OTHER registry code.",
+      "sensitivity_flags": "THERAPEUTIC_PROTEIN|INFUSION_DELIVERY_STUDY",
+      "protocol_sha256": "5afd30967642916af07ad091098aad48129cd81ec88d48f70723cb2713887b99"
+    },
+    "NCT03683225": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_TREATMENT_INTERVENTION_NARRATIVE_REVIEW",
+      "family": "DRUG_COMBINATION",
+      "scope_tag": "PD_DRUG_COMBINATION_DEVELOPMENT",
+      "rationale": "CTC-413 administers pramipexole ER with aprepitant for safety, tolerability and initial efficacy. Although the title says parkinsonian disorders, the detailed description explicitly states all participants have idiopathic Parkinson disease.",
+      "sensitivity_flags": "DRUG_COMBINATION_STUDY",
+      "protocol_sha256": "092af26a2685b85767566c33e09dbb1fab8f12d7fbf130aa82cf208e2ccdc49b"
+    }
+  }
+}

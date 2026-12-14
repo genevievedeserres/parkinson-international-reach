@@ -1,0 +1,57 @@
+{
+  "batch": "COMMERCIAL_TRIAL_STUDY_SPECIFIC_REVIEW17_V1",
+  "snapshot": "parkinsons_research_20261121T200122_094848Z",
+  "recorded_at_utc": "2026-11-22T22:13:34.830921+00:00",
+  "changed_ids": [
+    "NCT04220762",
+    "NCT02763137",
+    "NCT04569656",
+    "NCT03944447"
+  ],
+  "preserved_non_pending_ids": [],
+  "decisions_before_sha256": "71db4d123873d9d066e367253d8da300fd8273fd8bf3ee1acd7837baecc70dee",
+  "decisions_after_sha256": "682e6d2e586523d51c3b434408e65edb318ce8be421a121bed47b4e1e0edf59a",
+  "input_sha256": {
+    "raw_snapshot": "d59eaa28ca39abe11c1d84d24bc61a202cba1071f346b83f73f853a7e2a9e9ae",
+    "review_pack": "792424b9ad0b9288993d2d93df9126f22feb1d9b4a3606d5d8a5a12892a99aa8",
+    "sponsor_decisions": "8688c15b587176954245096e79d4dc66d73d821db49479ceddc43eb9be6cb52b"
+  },
+  "backup_file": "/workspace/scratch/56c23912bf37/working/validation_project/data/review/parkinsons_research_20261121T200122_094848Z/backups/clinical_decisions_before_rule17_20261122T221334_830921Z.csv",
+  "adjudications": {
+    "NCT04220762": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_TREATMENT_COMMERCIAL_LEAD_CONFIRMED",
+      "scope_tag": "PD_PATIENT_DRUG_DOSE_DEVELOPMENT",
+      "sensitivity_flags": "COMMERCIAL_CRO_LEAD|BOTANICAL_DRUG_AS_REGISTERED",
+      "rationale": "The phase 2 study assigns WIN-1001X dose groups or placebo to participants with early Parkinson disease and evaluates motor/nonmotor outcomes. The registry classifies the investigational product as DRUG, and the commercial Medi Help Line lead is confirmed by batch 16. Include under the existing drug-development scope. Product ownership is not attributed to the CRO.",
+      "protocol_sha256": "46ba3c4eb2274873cba99f8c4c00fadb0fc27d312475d716d44a3320ccff2c54"
+    },
+    "NCT02763137": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_TREATMENT_COMMERCIAL_LEAD_CONFIRMED",
+      "scope_tag": "PD_PATIENT_DRUG_ADMINISTRATION_PK",
+      "sensitivity_flags": "CORPORATE_HEALTHCARE_LEAD|DRUG_ADMINISTRATION_STUDY|FIRST_POSTED_AFTER_ACTUAL_COMPLETION",
+      "rationale": "The registered phase 2 trial administers levodopa/carbidopa with intermittent versus semi-continuous oral dosing to Parkinson disease participants for pharmacokinetics, tolerability and motor response. IRCCS San Raffaele Roma is a confirmed corporate lead. First Posted is 2016-05-05, so the record belongs to the 2015-2019 registration period even though the reported actual completion is 2015-10. Retain retrospective-registration sensitivity flag.",
+      "protocol_sha256": "b1c1da0cb42a0caf114295636131c04ed10aa58530bf52c2afdaebb9307175fb"
+    },
+    "NCT04569656": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_SYMPTOM_TREATMENT_AS_REGISTERED_DRUG",
+      "scope_tag": "PD_CONSTIPATION_FIBER_PREPARATION_AS_REGISTERED_DRUG",
+      "sensitivity_flags": "CORPORATE_HEALTHCARE_LEAD|PD_SYMPTOM_COMPLICATION_TREATMENT|FIBER_PREPARATION_SCOPE_BOUNDARY|FIRST_POSTED_AFTER_ACTUAL_COMPLETION",
+      "rationale": "The phase 2 interventional trial administers a partially hydrolyzed guar-gum/sodium-hyaluronate preparation to Parkinson disease patients with constipation. It is retained under the current registry-based DRUG and Parkinson-complication treatment scope, with a fiber-preparation boundary flag for a stricter pharmaceutical scope analysis. This is not an assertion of medicinal-product approval or regulatory classification. Actual completion is 2016-12-20 but First Posted is 2020-09-30; the follow-up-period registration is not evidence of research newly conducted in 2020.",
+      "protocol_sha256": "5133e7b12ed6b16b296081fc5a41c5c58a70ca933c086d73dff8aedfea381c16"
+    },
+    "NCT03944447": {
+      "decision": "PENDING",
+      "reason_code": "TREATMENT_DESIGN_AND_SPONSOR_RESPONSIBILITY_REVIEW",
+      "scope_tag": "BROAD_CANNABIS_STUDY_DESIGN_UNRESOLVED",
+      "sensitivity_flags": "BROAD_MULTICONDITION_STUDY|TREATMENT_ASSIGNMENT_UNRESOLVED|LLC_INC_RESPONSIBILITY_DISTINCTION",
+      "rationale": "Parkinson disease is explicitly a registry condition, and the record is labelled interventional phase 2 TREATMENT with a DRUG entry. The narrative emphasizes existing cannabis use, recommendations/certifications and repeated questionnaires; optional devices and multiple aims make the exact qualifying treatment-development component unclear. Do not classify it as observational solely from this description, and do not reject it solely for lacking a Parkinson-specific outcome. A 2022 applicant-authored grant proposal explicitly names NCT03944447 but describes both prior observational work and planned treatment research focused on pain/veterans. It distinguishes nonprofit OMNI Medical Services Inc. from a separate clinic-operating LLC. Retain the registered LLC lead and its existing company decision; do not replace it with the nonprofit collaborator. Eligibility remains unresolved pending clarification of study-specific intervention assignment and sponsor responsibilities.",
+      "supporting_source_url": "https://www.michigan.gov/cra/-/media/Project/Websites/cra/Grant-Information/FY22-VMR-Grant-Program---Received-Proposals/Omni-Medical-Services-2022.pdf",
+      "supporting_source_accessed_on": "2026-11-22",
+      "supporting_source_note": "Applicant-authored 2022 research proposal hosted by the State of Michigan. Pages 2-3 distinguish nonprofit Inc. from the LLC managing affiliated clinics and identify NCT03944447; subsequent sections describe past observational data and planned treatment research. This proposal does not resolve the qualifying Parkinson treatment-study component of the frozen registry record. No finding of grant award, study execution or regulatory approval is inferred.",
+      "protocol_sha256": "993843d4c0d8921f0679a0629712acb286e56460e4fbe05c292201265da0be27"
+    }
+  }
+}

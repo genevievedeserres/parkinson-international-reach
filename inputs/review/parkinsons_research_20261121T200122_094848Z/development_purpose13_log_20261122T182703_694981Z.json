@@ -1,0 +1,218 @@
+{
+  "batch": "DEVELOPMENT_PURPOSE_STUDY_SPECIFIC_REVIEW_V1",
+  "snapshot": "parkinsons_research_20261121T200122_094848Z",
+  "recorded_at_utc": "2026-11-22T18:27:03.694981+00:00",
+  "changed_ids": [
+    "NCT03407378",
+    "NCT02562768",
+    "NCT03022799",
+    "NCT04338997",
+    "NCT06247410",
+    "NCT04651153",
+    "NCT02565628",
+    "NCT03815071",
+    "NCT04265027",
+    "NCT04384666",
+    "NCT02486432",
+    "NCT06450184",
+    "NCT02373072",
+    "NCT04867642",
+    "NCT04693039",
+    "NCT04350177",
+    "NCT04164121",
+    "NCT02639221",
+    "NCT03068481",
+    "NCT04162275",
+    "NCT02764892",
+    "NCT05635461",
+    "NCT04875962",
+    "NCT05274568",
+    "NCT03887884"
+  ],
+  "preserved_non_pending_ids": [],
+  "decisions_before_sha256": "80003e589c0375c96ac6650c67b826447575b75cabdba85aa210414e9938f013",
+  "decisions_after_sha256": "7896e49705dfc9d9189897aa75229ff62df57a74721e2016ea2507d1f0fdc2c7",
+  "input_sha256": {
+    "raw_snapshot": "d59eaa28ca39abe11c1d84d24bc61a202cba1071f346b83f73f853a7e2a9e9ae",
+    "review_pack": "792424b9ad0b9288993d2d93df9126f22feb1d9b4a3606d5d8a5a12892a99aa8",
+    "sponsor_decisions": "188af6300414f6a6ec0d5637d022cf910b8f48a83319977675f20fcb93705d3d"
+  },
+  "backup_file": "/workspace/scratch/56c23912bf37/working/validation_project/data/review/parkinsons_research_20261121T200122_094848Z/backups/clinical_decisions_before_rule13_20261122T182703_694981Z.csv",
+  "adjudications": {
+    "NCT03407378": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "PD_PATIENT_TREATMENT_DEVELOPMENT",
+      "rationale": "IPT803 is administered as an adjunct/new treatment in patients with Parkinson disease; movement improvement and individual treatment response are assessed.",
+      "protocol_sha256": "0ef587443d616526746c078114784d81f2c7abe18e86191496179a3437d77bce"
+    },
+    "NCT02562768": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "HEALTHY_AND_PD_DRUG_DEVELOPMENT",
+      "rationale": "LY3154207 safety and tolerability are evaluated in healthy participants and a contingent Parkinson disease cohort.",
+      "protocol_sha256": "ef454d1886fc1770a4e2305950659fbc0446057aeaeb013086f622912f07f243"
+    },
+    "NCT03022799": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "HEALTHY_VOLUNTEER_DRUG_DEVELOPMENT",
+      "rationale": "KM-819 single/multiple ascending-dose safety, tolerability and pharmacokinetics study in healthy volunteers. The title and registered condition explicitly link development to Parkinson disease.",
+      "protocol_sha256": "69202defd5bc2b296e1d9d3369506dce9de94944959de283ebd2e65c6c5c3d30"
+    },
+    "NCT04338997": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "PD_PATIENT_DRUG_DEVELOPMENT",
+      "rationale": "IZD174 is administered in a dose-escalation study in Parkinson disease patients to assess exposure in plasma and cerebrospinal fluid.",
+      "protocol_sha256": "72501f97f1b580fefca2cb9f8e6a68764ccc77cd24d0fc55f253e997629c3a5a"
+    },
+    "NCT06247410": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "PD_DRUG_FORMULATION_DEVELOPMENT",
+      "rationale": "Generic rotigotine versus reference drug patch adhesion is compared in patients with Parkinson disease. Included under the formulation-development scope; flag for sensitivity excluding generic/formulation studies.",
+      "protocol_sha256": "c8ae0e0a2059dbd02d3218deaf383a7c165063ca3c03250a6819597defa3da45"
+    },
+    "NCT04651153": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "HEALTHY_AND_PD_DRUG_DEVELOPMENT",
+      "rationale": "Single-dose UCB7853 safety in healthy participants and multiple-dose safety in Parkinson disease participants support therapeutic development.",
+      "protocol_sha256": "1388e3345dfd4f56ede14353a72f155c9c926664e06169802ee5ed867199d40c"
+    },
+    "NCT02565628": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "PD_PATIENT_DRUG_DEVELOPMENT",
+      "rationale": "PF-06669571 multiple-dose safety, tolerability, pharmacokinetics and exploratory motor-symptom efficacy are evaluated in Parkinson disease patients.",
+      "protocol_sha256": "18a91db2977f74d83117477748d472928adc9c3f564a155db1a937483bcde953"
+    },
+    "NCT03815071": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "PD_PATIENT_CELL_TREATMENT_DEVELOPMENT",
+      "rationale": "Despite the HEALTH_SERVICES_RESEARCH label, the narrative describes administration of iPS-derived neural stem cells to evaluate safety and efficacy in Parkinson disease. Inclusion reflects the treatment described, not acceptance of the purpose label.",
+      "protocol_sha256": "8fec5d06168b416d0abb1cc9a42185800d0ed245ad76daab0aef08f0be5c5361"
+    },
+    "NCT04265027": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "HEALTHY_VOLUNTEER_BIOEQUIVALENCE",
+      "rationale": "Opicapone bioavailability, bioequivalence and tolerability across API sources are assessed in healthy volunteers; Parkinson disease is the registered condition. Included under the stated development scope; flag bioequivalence sensitivity.",
+      "protocol_sha256": "8a08df62f40b19d7c36269d3fbd4f02fd1c3627488b6694aa4b193bcfbfecad2"
+    },
+    "NCT04384666": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "HEALTHY_VOLUNTEER_DRUG_FORMULATION_PK",
+      "rationale": "LY03003 rotigotine injection and the reference rotigotine patch are compared for pharmacokinetics in healthy volunteers; Parkinson disease is the registered condition.",
+      "protocol_sha256": "9c6587f8cf46c3204415d3dcde764e59336ddec9c6c84d79ad185da84b7cd029"
+    },
+    "NCT02486432": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "HEALTHY_VOLUNTEER_DRUG_TOLERABILITY",
+      "rationale": "Sinemet levodopa/carbidopa divided-dose tolerability is assessed in healthy volunteers; Parkinson disease is the registered condition. A missing purpose label does not negate the drug-development description.",
+      "protocol_sha256": "ab625e4f6e969944db117dced7e917e17bae3f1d6462f02387f71c8468c61929"
+    },
+    "NCT06450184": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "HEALTHY_VOLUNTEER_BIOEQUIVALENCE",
+      "rationale": "Pimavanserin test and reference capsules are compared for bioequivalence in healthy volunteers; Parkinson disease psychosis is the registered condition. Flag bioequivalence sensitivity.",
+      "protocol_sha256": "270ef3cc6171822d1a25077665028ee7ec756644186c6ee768a415b8d946cea2"
+    },
+    "NCT02373072": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "PD_PATIENT_DRUG_DEVELOPMENT",
+      "rationale": "PF-06649751 dose escalation assesses safety, tolerability and pharmacokinetics in Parkinson disease; motor assessment is a secondary endpoint.",
+      "protocol_sha256": "072eff947d7c3df3bcb5251e581888087455c451ce32eeba6252b84daa9cea8d"
+    },
+    "NCT04867642": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "HEALTHY_AND_PD_DRUG_DEVELOPMENT",
+      "rationale": "UCB0022 safety, tolerability, pharmacokinetics and food effects are evaluated; title and conditions explicitly include Parkinson disease participants.",
+      "protocol_sha256": "7272fef983a256c52300cc324423d89191b5bfed08cbbf3be0374bbe4bcaa260"
+    },
+    "NCT04693039": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "PD_PATIENT_DRUG_DEVELOPMENT",
+      "rationale": "Phenlarmide safety, tolerability, pharmacokinetics and exploratory efficacy are assessed in early/middle-stage Parkinson disease patients.",
+      "protocol_sha256": "3ec1e648f7176ddd56d039f484f7f7dcd8e034f38ba0bb0aa6ce2d4a047349e5"
+    },
+    "NCT04350177": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "HEALTHY_AND_PD_DRUG_DEVELOPMENT",
+      "rationale": "IkT-148009 single/multiple-dose safety and tolerability are assessed in healthy elderly participants and a specified Parkinson disease patient cohort.",
+      "protocol_sha256": "86d6fc483e8acd9e2c903fa5358e19d510fc7fd5858239242cd9a57fa693f1dc"
+    },
+    "NCT04164121": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "HEALTHY_VOLUNTEER_DRUG_DEVELOPMENT",
+      "rationale": "Phenlarmide safety, tolerability and pharmacokinetics in healthy volunteers are intended to inform later clinical dosing; Parkinson disease is the registered condition.",
+      "protocol_sha256": "e9f08435259f78797940789daff7da12d5596814d08fd56e72fb2ef90b95b177"
+    },
+    "NCT02639221": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "HEALTHY_VOLUNTEER_DRUG_DEVELOPMENT",
+      "rationale": "PXT002331 first-in-human single/multiple-dose safety, tolerability and pharmacokinetics in healthy volunteers are linked to Parkinson disease through the registered condition; missing purpose remains documented.",
+      "protocol_sha256": "0f135bd427a4463ac1c1485de18fafae2d452eab499871bdd75eada658d8b512"
+    },
+    "NCT03068481": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "HEALTHY_AND_PD_DRUG_DEVELOPMENT",
+      "rationale": "KDT-3594 safety and pharmacokinetics are assessed in healthy men and Parkinson disease patients, with exploratory patient efficacy.",
+      "protocol_sha256": "f3f398b28b54af603a583927ac162e7d29be51b2dbcb619a429141a6f7fb0769"
+    },
+    "NCT04162275": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "HEALTHY_VOLUNTEER_DRUG_DEVELOPMENT",
+      "rationale": "Finamine single-dose safety, tolerability and pharmacokinetics in healthy adults inform subsequent dosing; Parkinson disease is the registered condition. Product name is retained as recorded and not silently equated with another product.",
+      "protocol_sha256": "2d8b97e452baf791ec60e1471e3935ba98cee537f3fd39bba6d11b5377eb9ff6"
+    },
+    "NCT02764892": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "HEALTHY_VOLUNTEER_THERAPEUTIC_DOSE_SELECTION",
+      "rationale": "V81444 is administered to select a dose for future Parkinson treatment trials and assess safety. PET receptor occupancy measures the therapeutic drug effect; the objective is not development of the imaging tracer.",
+      "protocol_sha256": "2c3473c2da98f8beda9fc8aef805aba27aef7019a1cd51d2504bfd456cd2245c"
+    },
+    "NCT05635461": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "HEALTHY_VOLUNTEER_FORMULATION_FOOD_EFFECT",
+      "rationale": "CVN424 suspension/tablet relative bioavailability and food effects are assessed in healthy volunteers; Parkinson disease is the registered condition.",
+      "protocol_sha256": "1b275a62f650ece1ea67640ac8adf0ac03301b782d0bc67204a55e84774e2b19"
+    },
+    "NCT04875962": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "HEALTHY_AND_PD_DRUG_DEVELOPMENT",
+      "rationale": "UCB0599 safety, tolerability and single/multiple-dose pharmacokinetics are assessed in healthy participants and Parkinson disease participants.",
+      "protocol_sha256": "49341ae0e2403c21e03e92933ff758284de2c503bea39118e4e6f9df820f3a26"
+    },
+    "NCT05274568": {
+      "decision": "EXCLUDE",
+      "reason_code": "IMAGING_NOT_TREATMENT",
+      "scope_tag": "IMAGING_AGENT_DEVELOPMENT",
+      "rationale": "The investigational product is the alpha-synuclein PET radiopharmaceutical [18F]UCB-2897. Objectives concern imaging signal, tracer microdose safety, dosimetry and imaging protocol; no Parkinson treatment product is being evaluated.",
+      "protocol_sha256": "9a48caa40bf3b7a27955b1cd887a208d95d57f4151afd1549557f09c039bc121"
+    },
+    "NCT03887884": {
+      "decision": "INCLUDE",
+      "reason_code": "PD_DEVELOPMENT_NARRATIVE_REVIEW",
+      "scope_tag": "PD_PATIENT_DRUG_FORMULATION_PK",
+      "rationale": "CVT-301 inhaled levodopa and oral Sinemet are administered for a pharmacokinetic crossover comparison under fed conditions in Parkinson disease patients.",
+      "protocol_sha256": "fedac4e677c4119daa54edbfe156a4ac68adf03ff4df495323e5c10eac30c209"
+    }
+  }
+}

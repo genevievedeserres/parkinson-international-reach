@@ -1,0 +1,157 @@
+{
+  "batch": "INDICATION_LINK_STUDY_SPECIFIC_REVIEW_V1",
+  "snapshot": "parkinsons_research_20261121T200122_094848Z",
+  "recorded_at_utc": "2026-11-22T18:57:31.038097+00:00",
+  "changed_ids": [
+    "NCT04208152",
+    "NCT03954600",
+    "NCT02640729",
+    "NCT05532358",
+    "NCT03750552",
+    "NCT03325556",
+    "NCT02606682",
+    "NCT04095793"
+  ],
+  "preserved_non_pending_ids": [],
+  "decisions_before_sha256": "e83b1e83f67097fb6b6c44f74d62fdcc2eeb1e1d157c1fa34d588953854e776e",
+  "decisions_after_sha256": "ee2e7ed3fce8b44a20eb1a21bd1c32b3382ca3a81bae62f774122bbcfcd1c44e",
+  "input_sha256": {
+    "raw_snapshot": "d59eaa28ca39abe11c1d84d24bc61a202cba1071f346b83f73f853a7e2a9e9ae",
+    "review_pack": "792424b9ad0b9288993d2d93df9126f22feb1d9b4a3606d5d8a5a12892a99aa8",
+    "sponsor_decisions": "188af6300414f6a6ec0d5637d022cf910b8f48a83319977675f20fcb93705d3d"
+  },
+  "backup_file": "/workspace/scratch/56c23912bf37/working/validation_project/data/review/parkinsons_research_20261121T200122_094848Z/backups/clinical_decisions_before_rule15_20261122T185731_038097Z.csv",
+  "adjudications": {
+    "NCT04208152": {
+      "reason_code": "PD_DEVELOPMENT_LINK_PRIMARY_SOURCE",
+      "scope_tag": "HEALTHY_VOLUNTEER_PD_LINK_CORROBORATED",
+      "population": "HEALTHY_VOLUNTEERS",
+      "pd_link_basis": "REGISTRY_KEYWORD_PLUS_PRIMARY_SOURCE",
+      "sensitivity_flags": "HEALTHY_VOLUNTEER_STUDY|EXTERNALLY_CORROBORATED_PD_LINK|MULTIPLE_DEVELOPMENT_INDICATIONS",
+      "rationale": "Anle138b safety, tolerability and pharmacokinetics are studied in healthy volunteers. Parkinson disease appears in registry keywords, not the condition label. The original clinical study publication explicitly identifies NCT04208152 and places the trial in Parkinson/synucleinopathy treatment development. Included under the existing healthy-volunteer development scope; no Parkinson patient cohort is asserted.",
+      "supporting_sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9065877/",
+          "source_type": "ORIGINAL_CLINICAL_RESEARCH_PUBLICATION",
+          "accessed_on": "2026-11-22",
+          "identifier": "PMID:35500536; DOI:10.1016/j.ebiom.2022.104021",
+          "evidence_summary_paraphrase": "The original anle138b phase 1a publication names NCT04208152, describes healthy-volunteer dosing and evaluates exposure in relation to Parkinson preclinical models as a step toward patient trials."
+        }
+      ],
+      "decision": "INCLUDE",
+      "protocol_sha256": "fd859e89b4f511c0459133e2eef1a7a8250c084f49f96ae61c6d072f969924b2"
+    },
+    "NCT03954600": {
+      "reason_code": "PD_DEVELOPMENT_LINK_PRIMARY_SOURCE",
+      "scope_tag": "HEALTHY_VOLUNTEER_PD_LINK_CORROBORATED",
+      "population": "HEALTHY_VOLUNTEERS",
+      "pd_link_basis": "REGISTRY_KEYWORD_PLUS_PRIMARY_SOURCE",
+      "sensitivity_flags": "HEALTHY_VOLUNTEER_STUDY|EXTERNALLY_CORROBORATED_PD_LINK|MULTIPLE_DEVELOPMENT_INDICATIONS|SPONSOR_SOURCE_SUPPORT",
+      "rationale": "NPT520-34 is evaluated for single/multiple-dose safety, tolerability and pharmacokinetics in healthy volunteers. Registry keywords name Parkinson disease and ALS. A company-authored announcement explicitly connects the NPT520-34 healthy-volunteer phase 1 study to Parkinson and ALS treatment development. The announcement does not name the NCT ID; its connection is inferred from the matching sponsor, molecule and phase/design. This supporting evidence establishes development relevance, not efficacy or a Parkinson patient cohort.",
+      "supporting_sources": [
+        {
+          "url": "https://www.biospace.com/neuropore-completes-phase-1-clinical-trial-in-healthy-volunteers-with-npt520-34-a-therapeutic-candidate-aimed-at-treating-parkinson-s-disease-and-amyotrophic-lateral-sclerosis",
+          "source_type": "SPONSOR_PRESS_RELEASE_REPUBLISHED",
+          "accessed_on": "2026-11-22",
+          "identifier": "Neuropore Therapies release; Business Wire 20200113005024",
+          "evidence_summary_paraphrase": "Neuropore announcement dated 2020-01-13 describes its completed single/multiple-dose healthy-volunteer phase 1 NPT520-34 study as development for Parkinson disease and ALS. Republished company statement, not independent clinical results verification. Match to registry inferred from sponsor, molecule and design."
+        }
+      ],
+      "decision": "INCLUDE",
+      "protocol_sha256": "32c7e727c687b73ec5cd9f3b3efff831a9041c53dd32bf555e1785650aaecffd"
+    },
+    "NCT02640729": {
+      "reason_code": "PD_COHORT_IN_INCLUSION_CRITERIA",
+      "scope_tag": "MIXED_DISEASE_PD_DEMENTIA_TREATMENT",
+      "population": "MIXED_DISEASE_PD_ELIGIBLE",
+      "pd_link_basis": "INCLUSION_CRITERIA",
+      "sensitivity_flags": "MIXED_DISEASE_PD_ELIGIBLE|PD_SYMPTOM_COMPLICATION_TREATMENT",
+      "rationale": "Nelotanserin is administered for visual hallucinations in Lewy body dementia. The inclusion criteria explicitly allow Parkinson disease dementia as well as LBD. Included for an eligible Parkinson-related dementia cohort, not on an assumption that all Lewy body dementia is Parkinson disease. Eligibility does not prove the number of Parkinson participants actually enrolled.",
+      "supporting_sources": [],
+      "decision": "INCLUDE",
+      "protocol_sha256": "922c10c7478b0c721178f911d3b553d62a8f063419f9fed3661fec07aac3226f"
+    },
+    "NCT05532358": {
+      "reason_code": "PD_DEVELOPMENT_LINK_PRIMARY_SOURCE",
+      "scope_tag": "HEALTHY_VOLUNTEER_PD_LINK_CORROBORATED",
+      "population": "HEALTHY_VOLUNTEERS",
+      "pd_link_basis": "REGISTRY_KEYWORD_PLUS_PRIMARY_SOURCE",
+      "sensitivity_flags": "HEALTHY_VOLUNTEER_STUDY|EXTERNALLY_CORROBORATED_PD_LINK|MULTIPLE_DEVELOPMENT_INDICATIONS|DRUG_INTERACTION_STUDY",
+      "rationale": "TEV-56286 (anle138b) drug interactions are studied in healthy volunteers. The registry has a Parkinson keyword and the Health Research Authority research summary explicitly identifies NCT05532358 and Parkinson/MSA treatment development. Included as treatment-development support, without claiming a Parkinson patient cohort or Parkinson-exclusive development.",
+      "supporting_sources": [
+        {
+          "url": "https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/drug-drug-interaction-study-of-tev-56286-qsc206250/",
+          "source_type": "REGULATORY_RESEARCH_SUMMARY",
+          "accessed_on": "2026-11-22",
+          "identifier": "IRAS:1005958; REC:22/FT/0098; NCT05532358",
+          "evidence_summary_paraphrase": "The UK Health Research Authority page identifies NCT05532358, MODAG as sponsor and healthy-volunteer TEV-56286 interaction testing for potential Parkinson disease and MSA treatment."
+        }
+      ],
+      "decision": "INCLUDE",
+      "protocol_sha256": "a387da3dd0835051bc87fbc05776c27897424a7ec95c79791c3e500c5cc5e622"
+    },
+    "NCT03750552": {
+      "reason_code": "PD_COHORT_IN_INCLUSION_CRITERIA",
+      "scope_tag": "MIXED_DISEASE_PD_NOH_TREATMENT",
+      "population": "MIXED_DISEASE_PD_ELIGIBLE",
+      "pd_link_basis": "INCLUSION_CRITERIA",
+      "sensitivity_flags": "MIXED_DISEASE_PD_ELIGIBLE|PD_SYMPTOM_COMPLICATION_TREATMENT",
+      "rationale": "Ampreloxetine is administered for symptomatic neurogenic orthostatic hypotension in primary autonomic failure. The inclusion criteria explicitly define Parkinson disease participants using UKPDS diagnostic criteria, alongside MSA and pure autonomic failure groups. Included for the eligible Parkinson cohort; MSA and pure autonomic failure are not equated with Parkinson disease.",
+      "supporting_sources": [],
+      "decision": "INCLUDE",
+      "protocol_sha256": "69e6d65480f4a4164d833a14cc57cf99cf56e416c7867222c0853667f07a7cb8"
+    },
+    "NCT03325556": {
+      "reason_code": "PD_COHORT_IN_INCLUSION_CRITERIA",
+      "scope_tag": "MIXED_DISEASE_PD_DEMENTIA_PSYCHOSIS_TREATMENT",
+      "population": "MIXED_DISEASE_PD_ELIGIBLE",
+      "pd_link_basis": "INCLUSION_CRITERIA",
+      "sensitivity_flags": "MIXED_DISEASE_PD_ELIGIBLE|PD_SYMPTOM_COMPLICATION_TREATMENT",
+      "rationale": "Pimavanserin relapse prevention is studied in dementia-related psychosis. The inclusion criteria explicitly admit dementia associated with Parkinson disease among several dementia diagnoses. Included under the documented mixed-disease rule; a generic dementia-related psychosis label alone would not establish Parkinson eligibility.",
+      "supporting_sources": [],
+      "decision": "INCLUDE",
+      "protocol_sha256": "5ae25e1f90e7bb6d06cb26ebdda062c286041675a831e9ec7c8687e3b536fc04"
+    },
+    "NCT02606682": {
+      "reason_code": "PD_DEVELOPMENT_LINK_PRIMARY_SOURCE",
+      "scope_tag": "HEALTHY_VOLUNTEER_PD_LINK_CORROBORATED",
+      "population": "HEALTHY_VOLUNTEERS",
+      "pd_link_basis": "REGISTRY_KEYWORD_PLUS_PRIMARY_SOURCE",
+      "sensitivity_flags": "HEALTHY_VOLUNTEER_STUDY|EXTERNALLY_CORROBORATED_PD_LINK|SPONSOR_SOURCE_SUPPORT",
+      "rationale": "NPT200-11 single-dose safety, tolerability and pharmacokinetics are studied in healthy volunteers; Parkinson disease is a registry keyword. A company-authored phase 1 completion announcement links this development to a prospective Parkinson disease treatment, supported by original molecule research. The announcement does not name the NCT ID; its connection is inferred from matching sponsor, molecule, design and 55-participant count. No Parkinson patient cohort or demonstrated human efficacy is asserted.",
+      "supporting_sources": [
+        {
+          "url": "https://www.biospace.com/neuropore-therapies-announces-successful-completion-of-phase-i-with-its-lead-compound-npt200-11",
+          "source_type": "SPONSOR_PRESS_RELEASE_REPUBLISHED",
+          "accessed_on": "2026-11-22",
+          "identifier": "Neuropore Therapies release; Business Wire 20160322005337",
+          "evidence_summary_paraphrase": "Neuropore announcement dated 2016-03-22 describes the NPT200-11 single-ascending-dose phase 1 trial in 55 healthy volunteers and its intended Parkinson development. Match to registry inferred from sponsor, molecule, design and enrollment. Sponsor statement, not independent results verification."
+        },
+        {
+          "url": "https://www.nature.com/articles/s41598-018-34490-9",
+          "source_type": "ORIGINAL_PRECLINICAL_RESEARCH_PUBLICATION",
+          "accessed_on": "2026-11-22",
+          "identifier": "DOI:10.1038/s41598-018-34490-9",
+          "evidence_summary_paraphrase": "Original research describes NPT200-11 as a molecule developed to address Parkinson-related pathology. This is preclinical development context and does not show therapeutic benefit in human patients."
+        }
+      ],
+      "decision": "INCLUDE",
+      "protocol_sha256": "1e871fe50b5810f23c4733a61c667bf34850dfe5fe94db9f5f4e810a4a9dffa0"
+    },
+    "NCT04095793": {
+      "reason_code": "PD_COHORT_LINKED_EXTENSION",
+      "scope_tag": "MIXED_DISEASE_PD_ACTIVE_TREATMENT_EXTENSION",
+      "population": "MIXED_DISEASE_PD_ELIGIBLE",
+      "pd_link_basis": "PARENT_INCLUSION_CRITERIA_AND_EXTENSION_DESCRIPTION",
+      "sensitivity_flags": "MIXED_DISEASE_PD_ELIGIBLE|LINKED_ACTIVE_TREATMENT_EXTENSION|PD_SYMPTOM_COMPLICATION_TREATMENT",
+      "linked_nct_id": "NCT03829657",
+      "rationale": "This registration administers ampreloxetine in an open-label treatment extension for symptomatic neurogenic orthostatic hypotension in MSA, PD or pure autonomic failure. Eligibility requires completion of Study 0170 and continued satisfaction of its inclusion criteria. The same snapshot identifies NCT03829657 as Study 0170, whose inclusion criteria explicitly permit Parkinson disease. Count this distinct treatment registration under the existing extension rule and retain the parent link for sensitivity analysis.",
+      "supporting_sources": [],
+      "decision": "INCLUDE",
+      "protocol_sha256": "2445e0e67b8a39918b97d1d12c5fb69b750cab2abb89ea4b6227cabee9036668"
+    }
+  },
+  "linked_source_protocol_sha256": {
+    "NCT03829657": "853b6be0186071cb9f0744e7a5dc295263a9ef05f31e1d32372b4db7c5067c95"
+  }
+}
