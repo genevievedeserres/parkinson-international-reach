@@ -6,8 +6,7 @@ I examine whether commercial lead sponsors with eligible Parkinson’s registrat
 
 ## Read the paper and inspect the evidence
 
-- [Research paper — PDF](paper/International_Reach_Parkinson_Data_Focused_Draft.pdf)
-- [Editable paper — Word](paper/International_Reach_Parkinson_Data_Focused_Draft.docx)
+- [Research paper — PDF](paper/International_Reach_Parkinson_Genevieve_De_Serres.pdf)
 - [Five manuscript tables](reference_outputs/paper_tables.md)
 - [Dataset codebook and variable definitions](docs/sponsor_dataset_codebook.md)
 - [Data source, snapshot, reuse terms, and limitations](PROVENANCE.json)
@@ -89,7 +88,7 @@ Open these files inside that run folder:
 | `23_...log` through `27_...log` | The terminal output from each stage. |
 | `project/data/processed/` | Full sponsor tables, model results, sensitivity results, and manifests. |
 
-The submitted Word/PDF manuscript is included under `paper/`. This command reproduces the data analysis and its tables/figure; it does not typeset the manuscript.
+The submitted PDF manuscript is included under `paper/`. This command reproduces the data analysis and its tables/figure; it does not typeset the manuscript.
 
 ## What each stage does
 
@@ -156,7 +155,7 @@ This option checks exact versions and stops if they differ. The default command 
 
 | Location | Contents |
 | --- | --- |
-| `paper/` | Research paper in PDF and editable Word formats. |
+| `paper/` | Research paper in PDF format. |
 | `scripts/` and `reproduce.py` | Analysis stages and the one-command runner. |
 | `inputs/raw/` | Compressed full public registry snapshot. |
 | `inputs/screening/` and `inputs/review/` | Recorded screening, eligibility, commercial-status, and sponsor-identity decisions, including correction logs. |
