@@ -1,0 +1,13 @@
+{
+  "offline_with_python_network_connections_denied": {
+    "exit_code": 0,
+    "seconds": 29.175953950000803,
+    "status": "PASS"
+  },
+  "modified_frozen_input_rejected": {
+    "exit_code": 1,
+    "status": "PASS"
+  },
+  "windows_python312_binary_distributions_available": true,
+  "windows_execution_tested": false
+}

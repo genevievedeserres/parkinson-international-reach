@@ -1,0 +1,245 @@
+{
+  "command": "python reproduce.py",
+  "exit_code": 0,
+  "wall_seconds_including_installation": 56.48895170800006,
+  "local_test_commit": "36858d1e16278861ddecab9f681c44f2aa3452ba",
+  "fresh_private_environment": true,
+  "launched_from_another_directory": true,
+  "path_contains_spaces": true,
+  "installation_source": "Prefetched public PyPI wheels; no existing environment or model outputs copied.",
+  "receipt": {
+    "status": "PASS",
+    "completed_at_utc": "2026-12-13T21:13:44.121327+00:00",
+    "analysis_seconds": 20.63794688500002,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "versions": {
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "fonttools": "4.69.1",
+      "formulaic": "1.2.2",
+      "interface_meta": "2.0.1",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.10.8",
+      "narwhals": "2.31.0",
+      "numpy": "2.3.5",
+      "packaging": "26.4",
+      "pandas": "2.2.3",
+      "patsy": "1.0.3",
+      "pillow": "13.0.0",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "4.0.0",
+      "pytz": "2026.6",
+      "scipy": "1.17.0",
+      "statsmodels": "0.15.0",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "wrapt": "2.5.2"
+    },
+    "snapshot": "parkinsons_research_20261121T200122_094848Z",
+    "seed": 2026,
+    "random_estimation_used": false,
+    "run_id": "run-20261213T211323_556722Z",
+    "stages": [
+      {
+        "script": "23_build_provisional_sponsor_dataset.py",
+        "status": "PASS",
+        "seconds": 2.4538949429997956
+      },
+      {
+        "script": "24_fit_provisional_logistic_regression.py",
+        "status": "PASS",
+        "seconds": 4.550616205999177
+      },
+      {
+        "script": "25_check_identity_and_volume_choices.py",
+        "status": "PASS",
+        "seconds": 6.711319688000003
+      },
+      {
+        "script": "26_prepare_research_results_report.py",
+        "status": "PASS",
+        "seconds": 6.1579266460003055
+      },
+      {
+        "script": "27_export_paper_tables.py",
+        "status": "PASS",
+        "seconds": 0.05460125399986282
+      }
+    ],
+    "verification": {
+      "status": "PASS",
+      "reference_csv_files_compared": 26,
+      "reference_csv_cells_compared": 96631,
+      "numeric_relative_tolerance": 1e-07,
+      "numeric_absolute_tolerance": 1e-09,
+      "fresh_output_hashes_verified": 33,
+      "paper_tables_matching_manuscript": 5,
+      "independent_log_likelihood": -48.663444039036015,
+      "reference_model": {
+        "scenario_id": "E0000",
+        "geography_policy": "KNOWN_REACH_ONLY",
+        "fit_status": "OK",
+        "fit_message": "",
+        "sponsors": 82,
+        "continuing": 26,
+        "not_continuing": 56,
+        "unknown_reach_sponsors": 6,
+        "international_reach_log_odds": -0.03702774930130497,
+        "international_reach_odds_ratio": 0.9636493943806366,
+        "international_reach_or_ci95_low": 0.31351717198769835,
+        "international_reach_or_ci95_high": 2.9619435178070708,
+        "international_reach_wald_p": 0.9484673589726087,
+        "adjusted_probability_difference": -0.007476154671752912,
+        "adjusted_difference_ci95_low": -0.23360617215345258,
+        "adjusted_difference_ci95_high": 0.21865386280994675,
+        "log_likelihood": -48.663444039035994,
+        "aic": 103.32688807807199,
+        "score_max_per_observation": 1.2185374660520011e-17,
+        "design_condition_number": 5.168379911925275,
+        "smallest_reach_outcome_cell": 12,
+        "separation_lp_margin_sum": 0.0,
+        "fit_warnings": "",
+        "analysis_status": "PROVISIONAL_ASSOCIATION_WITH_FIXED_IDENTITY_MAPPING"
+      },
+      "csv_comparisons": [
+        {
+          "file": "23_sponsor_dataset/eligibility_scenario_assumptions.csv",
+          "rows": 16,
+          "status": "PASS"
+        },
+        {
+          "file": "23_sponsor_dataset/eligibility_scenario_sponsors.csv",
+          "rows": 1432,
+          "status": "PASS"
+        },
+        {
+          "file": "23_sponsor_dataset/pending_trial_impact.csv",
+          "rows": 4,
+          "status": "PASS"
+        },
+        {
+          "file": "23_sponsor_dataset/regression_input_known_reach_provisional.csv",
+          "rows": 82,
+          "status": "PASS"
+        },
+        {
+          "file": "23_sponsor_dataset/sponsor_analysis_provisional.csv",
+          "rows": 88,
+          "status": "PASS"
+        },
+        {
+          "file": "23_sponsor_dataset/sponsors_unknown_reach.csv",
+          "rows": 6,
+          "status": "PASS"
+        },
+        {
+          "file": "23_sponsor_dataset/trial_aggregation_audit.csv",
+          "rows": 583,
+          "status": "PASS"
+        },
+        {
+          "file": "24_logistic_regression/covariate_support.csv",
+          "rows": 16,
+          "status": "PASS"
+        },
+        {
+          "file": "24_logistic_regression/eligibility_geography_sensitivity.csv",
+          "rows": 48,
+          "status": "PASS"
+        },
+        {
+          "file": "24_logistic_regression/leave_one_sponsor_out.csv",
+          "rows": 82,
+          "status": "PASS"
+        },
+        {
+          "file": "24_logistic_regression/likelihood_ratio_tests.csv",
+          "rows": 2,
+          "status": "PASS"
+        },
+        {
+          "file": "24_logistic_regression/model_comparison.csv",
+          "rows": 3,
+          "status": "PASS"
+        },
+        {
+          "file": "24_logistic_regression/reference_coefficients.csv",
+          "rows": 3,
+          "status": "PASS"
+        },
+        {
+          "file": "24_logistic_regression/reference_fitted_probabilities.csv",
+          "rows": 82,
+          "status": "PASS"
+        },
+        {
+          "file": "24_logistic_regression/reference_probability_contrast.csv",
+          "rows": 1,
+          "status": "PASS"
+        },
+        {
+          "file": "25_identity_volume_checks/identity_sensitivity_results.csv",
+          "rows": 7,
+          "status": "PASS"
+        },
+        {
+          "file": "25_identity_volume_checks/identity_trial_assignments.csv",
+          "rows": 2247,
+          "status": "PASS"
+        },
+        {
+          "file": "25_identity_volume_checks/identity_variant_definitions.csv",
+          "rows": 7,
+          "status": "PASS"
+        },
+        {
+          "file": "25_identity_volume_checks/identity_variant_sponsors.csv",
+          "rows": 618,
+          "status": "PASS"
+        },
+        {
+          "file": "25_identity_volume_checks/probability_standardization_support.csv",
+          "rows": 2,
+          "status": "PASS"
+        },
+        {
+          "file": "25_identity_volume_checks/quadratic_shape_test.csv",
+          "rows": 1,
+          "status": "PASS"
+        },
+        {
+          "file": "25_identity_volume_checks/shared_range_excluded_sponsors.csv",
+          "rows": 9,
+          "status": "PASS"
+        },
+        {
+          "file": "25_identity_volume_checks/volume_and_support_results.csv",
+          "rows": 5,
+          "status": "PASS"
+        },
+        {
+          "file": "26_research_report/remaining_review_checklist.csv",
+          "rows": 14,
+          "status": "PASS"
+        },
+        {
+          "file": "26_research_report/selection_flow.csv",
+          "rows": 13,
+          "status": "PASS"
+        },
+        {
+          "file": "26_research_report/sensitivity_summary.csv",
+          "rows": 4,
+          "status": "PASS"
+        }
+      ]
+    },
+    "limitations": [
+      "Analysis reproduction from frozen recorded review decisions; not a new clinical/legal review.",
+      "ClinicalTrials.gov is not queried by this command.",
+      "Timestamps, environment metadata, and image bytes can differ while numerical results agree."
+    ]
+  },
+  "tracked_files_unchanged_after_tests": true
+}

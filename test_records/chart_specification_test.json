@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "chart_rows_compared": 11,
+  "point_and_interval_values_compared": 33,
+  "logarithmic_axis": true,
+  "self_contained_script": true,
+  "svg_export_configured": true,
+  "report_embeds_exact_generated_chart": true,
+  "tables_link_to_existing_chart": true,
+  "visual_browser_execution": "Not performed: local Chromium executable is unavailable."
+}
