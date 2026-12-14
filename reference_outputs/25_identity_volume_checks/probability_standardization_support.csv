@@ -1,0 +1,3 @@
+﻿standardization_population;sponsors_averaged;fitting_sample_sponsors;probability_if_reach_0;probability_if_reach_1;difference;standard_error;ci95_low;ci95_high;interpretation
+ALL_REFERENCE_MODEL_SPONSORS;82;82;0.3206692779372689;0.31319312326551585;-0.007476154671752912;0.11537457793377041;-0.23360617215345258;0.21865386280994675;"Same original coefficients/covariance; only averaging population changes."
+REFERENCE_SPONSORS_IN_SHARED_RANGE;73;82;0.2871716177643337;0.2798396344182723;-0.007331983346061359;0.11316906223192419;-0.22913926948480484;0.21447530279268212;"Same original coefficients/covariance; only averaging population changes."

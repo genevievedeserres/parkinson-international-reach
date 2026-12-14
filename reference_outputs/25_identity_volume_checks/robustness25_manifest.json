@@ -1,0 +1,64 @@
+{
+  "method": "EXPLORATORY_IDENTITY_VOLUME_CHECKS25_V1",
+  "snapshot": "parkinsons_research_20261121T200122_094848Z",
+  "status": "COMPLETE",
+  "generated_at_utc": "2026-11-23T18:28:42.230889+00:00",
+  "input_dataset_manifest_sha256": "3885d7cc17d6effbf75beffcaf56ffd4767fa0fdbe701ff5b06aa0595001ee94",
+  "input_regression24_manifest_sha256": "55567645eeb32bed03672671fbed6fe34001643393e250d67bc1add7346985e7",
+  "input_identity_cases_sha256": "b35d411a4d8fda99987447635eb4a7d3f1f0a6cf7bb2c477c5642db547e87452",
+  "script_sha256": {
+    "23_build_provisional_sponsor_dataset.py": "7c2c24a98fd59efe8cb0c8d296dcfca540000fd3d79a2f0e56769dcf9010925e",
+    "24_fit_provisional_logistic_regression.py": "f3c96ccd4e3a155d695b775f5a282b33403ceaa94b6ca25abe62bd4b27508d0d",
+    "25_check_identity_and_volume_choices.py": "c2b3fc0e4965b2ab3db2e78f94a9ebf7920312f9f1887405fe0e0aec291960f7"
+  },
+  "identity_fit_attempts": 7,
+  "identity_fit_successes": 7,
+  "volume_support_fit_attempts": 5,
+  "volume_support_fit_successes": 5,
+  "reference_model_sponsors": 82,
+  "shared_volume_range": [
+    1,
+    4
+  ],
+  "shared_range_model_sponsors": 73,
+  "shared_range_excluded_sponsors": 9,
+  "quadratic_shape_test": {
+    "comparison": "QUADRATIC_LOG_VS_ORIGINAL_LOG_SAME_SPONSORS",
+    "status": "OK",
+    "likelihood_ratio": 0.52621532294053,
+    "degrees_of_freedom": 1,
+    "p_value": 0.46820237688509636,
+    "interpretation": "Exploratory one-term shape diagnostic; not model selection or predictive validation."
+  },
+  "chart_estimates": 11,
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.10.8"
+  },
+  "limitations": [
+    "Exploratory checks chosen after the initial fit, not a new prespecified primary analysis.",
+    "All checks use recorded INCLUDE trials; actual PENDING decisions remain unresolved.",
+    "Hypothetical identity/family assignments are not new legal-identity evidence.",
+    "Group-unit variants change the question and are not an exhaustive ultimate-parent mapping.",
+    "AIC comparisons require the same outcome observations; identity and subset rows are not automatically ranked.",
+    "Only the nested same-sample quadratic addition receives a likelihood-ratio test.",
+    "Shared min/max ranges do not guarantee dense covariate support or remove confounding.",
+    "Intervals remain model-based asymptotic conditional estimates; no causal or validated predictive interpretation.",
+    "Original sources, sponsor map, main model and hypothesis are preserved; no model is selected automatically."
+  ],
+  "output_sha256": {
+    "identity_sensitivity_results.csv": "2f7bbb72aa655144cd9a87b9fa2d4895db3c5607ee61146082d543ea331c05b7",
+    "identity_variant_definitions.csv": "2e9980c0e0e0d899f66d41a3fffd48f2bd81227544f37f39db1ece9ce0b16b53",
+    "identity_trial_assignments.csv": "258f3a58dfd9f502bd75f0363006e738e244e4b19abf683c118e739ae7e15309",
+    "identity_variant_sponsors.csv": "0331af1e99084fc01e7b4c58e7eb771443a7f9938277362c9013f861a8418621",
+    "volume_and_support_results.csv": "94ce9bb797ceab514e107e3405d662f81f25f871a1fac0ac7d24d9c11cc9a6d0",
+    "quadratic_shape_test.csv": "8fca49915042893df8bbaaee782a895da2a6a31c53db7d1270ea909dc752043a",
+    "probability_standardization_support.csv": "bd8be0896dfb3d8af57f9f8bf77c34254416ced879a3f38b26f10079bc63ce2b",
+    "shared_range_excluded_sponsors.csv": "d8580818893fe65a51a5a6091bed955ce16029fdb60a4e4b40c803a85d2d8252",
+    "robustness_comparison.png": "2dce82a4a091ad8b6d02fb003ac83d022123143536c3042ae2b881d44cc156cb",
+    "robustness_explanation.md": "ba482586618bbabbcf4f2b6f7844593cdaddb4dcc19761e2b31ce237938874f4"
+  }
+}

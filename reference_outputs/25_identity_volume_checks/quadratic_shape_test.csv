@@ -1,0 +1,2 @@
+﻿comparison;status;likelihood_ratio;degrees_of_freedom;p_value;interpretation
+QUADRATIC_LOG_VS_ORIGINAL_LOG_SAME_SPONSORS;OK;0.52621532294053;1;0.46820237688509636;"Exploratory one-term shape diagnostic; not model selection or predictive validation."
