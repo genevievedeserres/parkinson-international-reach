@@ -1,0 +1,109 @@
+{
+  "method": "PROVISIONAL_SPONSOR_DATASET23_V1",
+  "snapshot": "parkinsons_research_20261121T200122_094848Z",
+  "status": "COMPLETE",
+  "generated_at_utc": "2026-11-23T01:28:35.418083+00:00",
+  "clinical_decisions": {
+    "EXCLUDE": 258,
+    "INCLUDE": 321,
+    "PENDING": 4
+  },
+  "reference_sponsors": 88,
+  "reference_continuing_sponsors": 27,
+  "reference_known_international_reach": 82,
+  "reference_unknown_international_reach": 6,
+  "reference_sponsors_with_any_country_gaps": 12,
+  "reference_international_sponsors": 37,
+  "reference_single_reported_country_sponsors": 45,
+  "reference_contingency_table": [
+    {
+      "international_reach": "0",
+      "continuation": 0,
+      "sponsors": 33
+    },
+    {
+      "international_reach": "0",
+      "continuation": 1,
+      "sponsors": 12
+    },
+    {
+      "international_reach": "1",
+      "continuation": 0,
+      "sponsors": 23
+    },
+    {
+      "international_reach": "1",
+      "continuation": 1,
+      "sponsors": 14
+    },
+    {
+      "international_reach": "UNKNOWN",
+      "continuation": 0,
+      "sponsors": 5
+    },
+    {
+      "international_reach": "UNKNOWN",
+      "continuation": 1,
+      "sponsors": 1
+    }
+  ],
+  "included_trial_registrations": 321,
+  "included_baseline_registrations": 182,
+  "included_followup_registrations": 139,
+  "included_followup_only_sponsor_ids": 65,
+  "pending_ids_in_bit_order": [
+    "NCT03944447",
+    "NCT04044131",
+    "NCT04202757",
+    "NCT06460038"
+  ],
+  "eligibility_scenarios": 16,
+  "scenario_baseline_sponsors_min": 88,
+  "scenario_baseline_sponsors_max": 91,
+  "input_files": {
+    "raw": {
+      "path": "data/raw/parkinsons_research_20261121T200122_094848Z/all_studies.json",
+      "sha256": "d59eaa28ca39abe11c1d84d24bc61a202cba1071f346b83f73f853a7e2a9e9ae"
+    },
+    "clinical": {
+      "path": "data/review/parkinsons_research_20261121T200122_094848Z/clinical_eligibility_decisions.csv",
+      "sha256": "0c24382e0684fbcfbad82c45f20eda95cf211105f1d06041f2930a41b6e3cf6a"
+    },
+    "commercial": {
+      "path": "data/review/parkinsons_research_20261121T200122_094848Z/sponsor_commercial_review.csv",
+      "sha256": "3b7daab044382122842dec026fd5cf70b3815fbbd3066822ea3ed0b1d38d5a2c"
+    },
+    "identity": {
+      "path": "data/review/parkinsons_research_20261121T200122_094848Z/sponsor_identity_map.csv",
+      "sha256": "8046e5a980c43ec28bafe58a96df76ee22d204a403aaf0d18db20cb437cbba9c"
+    },
+    "entity_followup": {
+      "path": "data/review/parkinsons_research_20261121T200122_094848Z/sponsor_entity_followup.csv",
+      "sha256": "67705e1c6abd7cd9e03caf572a6d5213ad8fd4e966a5c4adf637d51c69302f87"
+    },
+    "correction22_log": {
+      "path": "data/review/parkinsons_research_20261121T200122_094848Z/nonprofit_correction22_transaction.json",
+      "sha256": "2c4718b35fe847b2df3c1ec6c1743aafec052c31120223a8f413558e0a151a97"
+    }
+  },
+  "limits": [
+    "Provisional table, not a finalized analysis cohort or fitted model.",
+    "Reference uses recorded INCLUDE decisions only; all pending records are reported and varied separately.",
+    "Blank international_reach is unknown, never automatically zero.",
+    "Country values are distinct registry-reported labels, including jurisdictions/territories; no sovereignty recoding.",
+    "Current snapshot locations and sponsor labels may reflect later record changes.",
+    "Identity alternatives and clinical-scope sensitivity analyses remain to be assessed.",
+    "Default exact-name mappings and registry INDUSTRY commercial labels are not independently verified legal identities.",
+    "Scenario assignments never overwrite actual review decisions."
+  ],
+  "output_sha256": {
+    "sponsor_analysis_provisional.csv": "6e64eb41ad637a5cb978a53287324c1d0421e5c0d6a8d7e962c7c327b3aec6cc",
+    "regression_input_known_reach_provisional.csv": "e1726e2254ad566a3d1ed819315efd9506525613009a8d309f896949dd161422",
+    "sponsors_unknown_reach.csv": "8ac7d4a2ce4be167bb5ccc421850eec2284663f1191b1fc422bef6372e58a395",
+    "trial_aggregation_audit.csv": "709529707370019f6c8d8f16c0d6865ad6a10c87bc045b8581bcc80804f138e3",
+    "pending_trial_impact.csv": "385e0a5bf2f071385b99e904b8802e5c9c4b507c226a2805871f7ba73f6af58e",
+    "eligibility_scenario_assumptions.csv": "512e00c88eed8b4fa04ebf16cedfc4b9a34c2603976598bd4e7efc607ff3b245",
+    "eligibility_scenario_sponsors.csv": "fd3690acfcb599e095267212989a08ad51d7bb448c15d24fdb809a2db1295b84",
+    "sponsor_dataset_codebook.md": "4845d540936ce7509397aee8ab4b77a7ea1c5874b41aac6ce8e7024b6fb7b040"
+  }
+}
