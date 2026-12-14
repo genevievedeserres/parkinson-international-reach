@@ -1,0 +1,14 @@
+﻿stage;description;count;unit;parent_stage
+RAW;Broad registry records downloaded;2991;trial registrations;
+SCREEN_NOT_ADVANCED;Not advanced by initial structural screen;2239;trial registrations;RAW
+SCREEN_RETAINED;Advanced for relevance/sponsor review;752;trial registrations;RAW
+SET_ASIDE;Noncommercial lead: set aside before focused review;169;trial registrations;SCREEN_RETAINED
+CLINICAL_REGISTER;Focused clinical decision register;583;trial registrations;SCREEN_RETAINED
+INCLUDE;Recorded INCLUDE;321;trial registrations;CLINICAL_REGISTER
+EXCLUDE;Recorded EXCLUDE;258;trial registrations;CLINICAL_REGISTER
+PENDING;Actual PENDING decisions;4;trial registrations;CLINICAL_REGISTER
+MAPPED_INCLUDED_SPONSORS;Mapped sponsors among included registrations;153;provisional sponsor IDs;INCLUDE
+LATER_ONLY_SPONSORS;Later-only sponsors outside the baseline cohort;65;provisional sponsor IDs;MAPPED_INCLUDED_SPONSORS
+BASELINE_SPONSORS;Sponsors with at least one included 2015-2019 record;88;provisional sponsor IDs;MAPPED_INCLUDED_SPONSORS
+UNKNOWN_REACH;Baseline sponsors with unknown reach;6;provisional sponsor IDs;BASELINE_SPONSORS
+REFERENCE_MODEL;Sponsors in the provisional main model;82;provisional sponsor IDs;BASELINE_SPONSORS

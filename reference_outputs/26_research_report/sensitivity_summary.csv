@@ -1,0 +1,5 @@
+﻿check_group;attempts;successful;failed;smallest_point_estimate;largest_point_estimate;successful_intervals_including_one;interpretation
+Eligibility/geography scenarios;48;48;0;0.8371443636386392;1.052761649421162;48;Separate hypothetical eligibility/geography assignments with the current map fixed. Point-estimate ranges are not confidence intervals or mathematical bounds.
+Leave-one-sponsor-out influence checks;82;82;0;0.7941181902469585;1.11580034719423;;"Each removes one sponsor for a coefficient-influence check; no held-out predictions are evaluated. Point-estimate ranges are not confidence intervals or mathematical bounds."
+Sponsor identity variants;7;7;0;0.7540167843236707;1.0498097324499467;7;"Some assignments are hypothetical or change the analysis unit; not new legal-identity decisions. Point-estimate ranges are not confidence intervals or mathematical bounds."
+Volume forms and shared-range refit;5;5;0;0.9636493943806366;1.1535678162230019;5;"Four same-sample forms plus a smaller-population refit; no automatic ranking across different samples. Point-estimate ranges are not confidence intervals or mathematical bounds."

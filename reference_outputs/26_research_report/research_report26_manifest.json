@@ -1,0 +1,49 @@
+{
+  "method": "PROVISIONAL_RESEARCH_REPORT26_V1",
+  "snapshot": "parkinsons_research_20261121T200122_094848Z",
+  "status": "COMPLETE",
+  "generated_at_utc": "2026-11-24T02:11:58.277412+00:00",
+  "report_local_time": "2026-11-23T22:11:58.189447-04:00",
+  "report_timezone_requested": "America/Halifax",
+  "analysis_manifest_hashes": {
+    "23": "3885d7cc17d6effbf75beffcaf56ffd4767fa0fdbe701ff5b06aa0595001ee94",
+    "24": "55567645eeb32bed03672671fbed6fe34001643393e250d67bc1add7346985e7",
+    "25": "4b15c7eed61407543b7e07e96c8d523db7d499547692bb1917575ff864730aac"
+  },
+  "initial_screening_audit_sha256": "f7779042d8cfa714f15b94a2520ef6b769f89873dc86d9f6f70f59a0a8e5be3d",
+  "identity_case_register_sha256": "b35d411a4d8fda99987447635eb4a7d3f1f0a6cf7bb2c477c5642db547e87452",
+  "report_script_sha256": "4d80909232b8113dce13e0772238f6549967a2be1607099a2e569418634d2e2b",
+  "reference_sponsors": 88,
+  "model_sponsors": 82,
+  "pending_trial_reviews_listed": 4,
+  "unknown_reach_sponsors_listed": 6,
+  "review_checklist_items": 14,
+  "limitations": [
+    "Provisional report from recorded review decisions and conditional models; independent verification remains open.",
+    "No new model, eligibility decision, legal-identity adjudication or predictive validation is performed.",
+    "The results paragraph and LLM-use example require student verification/editing before final submission.",
+    "Generated templates/reports are refreshed on rerun. Existing editable drafts are preserved; manual eligibility decisions belong in review registers."
+  ],
+  "output_sha256": {
+    "research_results_report.html": "94b5cc24f43a6aab8352145a74c2d3091aca543ee3a15f6b06886e1ed5d12fa2",
+    "results_draft_generated.md": "039fe574857166977c8ced050799cda269e8e547bc8fe1344de7bf8b7886a2d0",
+    "selection_flow.csv": "0886cc05a5557942cc53a99a4010b34e3daa8bd33f9228527462c0610fdb98d2",
+    "sensitivity_summary.csv": "b96d386d6559664e17d269c61d35cc230665e677c62770e46907c7186677f673",
+    "remaining_review_checklist.csv": "905a715262abf118a0ced02c336dd921c68e8777ce8cd42f4dacedc0e3385fc6",
+    "llm_error_example_generated.md": "01a6cedceb66cc0c267c05c9fffb36b9991b34902f8b88a5ae171614b6333b61"
+  },
+  "editable_drafts": {
+    "results_draft.md": {
+      "status": "EXISTING_FILE_PRESERVED",
+      "template_file": "results_draft_generated.md",
+      "sha256_at_report_time": "da5a524aab0b53520513b9fc5e39f45a58f329e261211ad0bb5518120c41a7c8",
+      "managed_output": false
+    },
+    "llm_error_example_to_verify.md": {
+      "status": "EXISTING_FILE_PRESERVED",
+      "template_file": "llm_error_example_generated.md",
+      "sha256_at_report_time": "01a6cedceb66cc0c267c05c9fffb36b9991b34902f8b88a5ae171614b6333b61",
+      "managed_output": false
+    }
+  }
+}
