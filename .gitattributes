@@ -1,0 +1,3 @@
+# Exact hashes are checked; keep source and CSV line endings unchanged on Windows.
+* -text
+
