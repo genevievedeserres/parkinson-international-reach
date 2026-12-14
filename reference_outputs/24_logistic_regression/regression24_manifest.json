@@ -1,0 +1,137 @@
+{
+  "method": "PROVISIONAL_SPONSOR_LOGIT24_V1",
+  "snapshot": "parkinsons_research_20261121T200122_094848Z",
+  "status": "COMPLETE",
+  "generated_at_utc": "2026-11-23T18:08:42.878968+00:00",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "statsmodels": "0.15.0"
+  },
+  "input_dataset_manifest_sha256": "3885d7cc17d6effbf75beffcaf56ffd4767fa0fdbe701ff5b06aa0595001ee94",
+  "reference_scenario": "E0000",
+  "reference_model": {
+    "scenario_id": "E0000",
+    "geography_policy": "KNOWN_REACH_ONLY",
+    "fit_status": "OK",
+    "fit_message": "",
+    "sponsors": 82,
+    "continuing": 26,
+    "not_continuing": 56,
+    "unknown_reach_sponsors": 6,
+    "international_reach_log_odds": -0.03702774930130497,
+    "international_reach_odds_ratio": 0.9636493943806366,
+    "international_reach_or_ci95_low": 0.31351717198769835,
+    "international_reach_or_ci95_high": 2.9619435178070708,
+    "international_reach_wald_p": 0.9484673589726087,
+    "adjusted_probability_difference": -0.007476154671752912,
+    "adjusted_difference_ci95_low": -0.23360617215345258,
+    "adjusted_difference_ci95_high": 0.21865386280994675,
+    "log_likelihood": -48.663444039035994,
+    "aic": 103.32688807807199,
+    "score_max_per_observation": 1.2185374660520011e-17,
+    "design_condition_number": 5.168379911925275,
+    "smallest_reach_outcome_cell": 12,
+    "separation_lp_margin_sum": 0.0,
+    "fit_warnings": "",
+    "analysis_status": "PROVISIONAL_ASSOCIATION_WITH_FIXED_IDENTITY_MAPPING"
+  },
+  "adjusted_probability_contrast": {
+    "probability_if_reach_0": 0.3206692779372689,
+    "probability_if_reach_1": 0.31319312326551585,
+    "difference": -0.007476154671752912,
+    "standard_error": 0.11537457793377041,
+    "ci95_low": -0.23360617215345258,
+    "ci95_high": 0.21865386280994675
+  },
+  "coefficient_order": [
+    "intercept",
+    "international_reach",
+    "log1p_baseline_trial_count"
+  ],
+  "coefficients": [
+    -1.9259672563747752,
+    -0.03702774930130497,
+    1.155232159138994
+  ],
+  "covariance": [
+    [
+      0.35485229647010186,
+      0.028739677775071616,
+      -0.2991049687902801
+    ],
+    [
+      0.028739677775071713,
+      0.3282202731718161,
+      -0.18003099036138498
+    ],
+    [
+      -0.29910496879028015,
+      -0.18003099036138492,
+      0.37360517354505857
+    ]
+  ],
+  "model_comparisons": [
+    {
+      "comparison": "FULL_VS_INTERCEPT_ONLY",
+      "likelihood_ratio_statistic": 5.114659133811742,
+      "degrees_of_freedom": 2,
+      "p_value": 0.07751145346431587,
+      "interpretation": "In-sample nested-model likelihood comparison, not predictive validation."
+    },
+    {
+      "comparison": "FULL_VS_EARLIER_VOLUME_ONLY",
+      "likelihood_ratio_statistic": 0.00418382800299355,
+      "degrees_of_freedom": 1,
+      "p_value": 0.9484267830967783,
+      "interpretation": "In-sample nested-model likelihood comparison, not predictive validation."
+    }
+  ],
+  "eligibility_scenarios": 16,
+  "geography_policies": [
+    "KNOWN_REACH_ONLY",
+    "UNKNOWN_AS_0",
+    "UNKNOWN_AS_1"
+  ],
+  "sensitivity_fits_attempted": 48,
+  "sensitivity_fits_successful": 48,
+  "leave_one_out_attempted": 82,
+  "leave_one_out_successful": 82,
+  "observed_volume_ranges_by_reach": {
+    "0": [
+      1,
+      4
+    ],
+    "1": [
+      1,
+      21
+    ]
+  },
+  "shared_observed_volume_range": [
+    1,
+    4
+  ],
+  "sponsors_outside_shared_volume_range": 9,
+  "limitations": [
+    "Provisional snapshot associations; eligibility, identity and clinical-scope questions remain.",
+    "Wald and delta intervals are asymptotic, conditional on the chosen sample/mapping/model.",
+    "Missing-geography assignments are hypothetical constant assumptions, not multiple imputation or bounds.",
+    "Identity mapping is held fixed in the 48 current eligibility/geography fits.",
+    "Default registry INDUSTRY labels and exact-name identities are not independent historical legal audits.",
+    "Linear log-volume effect and common covariate support require further assessment.",
+    "In-sample fit and leave-one-out coefficient checks are not validated predictive performance.",
+    "No sponsor is automatically excluded for influence and no hypothesis is selected from sensitivity results."
+  ],
+  "output_sha256": {
+    "reference_coefficients.csv": "a331df557f198e9d9b034248e170f52ace418a6d920580fbb7925896d7bf0886",
+    "reference_probability_contrast.csv": "a76a5798d6a285b0854295486728dd66e8cc2c5b61e03d2efe61e704f087942c",
+    "model_comparison.csv": "85f3cb26bad285f4fadf7e678ed234378340b069771aa80a9e504c429b362171",
+    "likelihood_ratio_tests.csv": "8cb84f45e9fe878b4c91680ce733cc677ec0e265daa3c5b32459c7f3f9ef90e4",
+    "eligibility_geography_sensitivity.csv": "c40eee3031cf7f11b186662c9e41ee5c6aa4d055654d014b4629037b9fec52a2",
+    "leave_one_sponsor_out.csv": "7b49d5c751544270389081760369be291a35ceb65f9d96542b97a5e6069ba023",
+    "covariate_support.csv": "b41a84981186fbdeffe87e913ad5ca118904616152b9f30db254d667bdf22e68",
+    "reference_fitted_probabilities.csv": "d560482d406c18e8024e8be794b510d8a48fb4dc740f7a38d24b2c413d9efc9b",
+    "regression_explanation.md": "2907301a77ffcc6c56227bd11a6654bb266a1fad9e73f53c4f496dbd89c48292"
+  }
+}
